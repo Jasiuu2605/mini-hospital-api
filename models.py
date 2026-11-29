@@ -7,3 +7,4 @@ class HospitalRequest(SQLModel, table=True):
     item: str
     quantity: int
     status: str = "pending"
+    description: str | None = Field(default=None, nullable=True)
