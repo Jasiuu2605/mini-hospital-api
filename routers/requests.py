@@ -51,7 +51,7 @@ def get_request(request_id: int):
     request = get_request_by_id(request_id)
 
     if request is None:
-        return HTTPException(status_code=404, detail="Request not found")
+        raise HTTPException(status_code=404, detail="Request not found")
 
     return request
 
